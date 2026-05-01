@@ -1,0 +1,8 @@
+print("for adition")
+print(4+3)
+print("for subtraction")
+print(4-3)
+print("for multipcation")
+print(4*3)
+print("for division")
+print(4/3)
